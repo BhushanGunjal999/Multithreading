@@ -1,0 +1,17 @@
+class Writing implements Runnable
+{
+    
+    public void bookWriting() 
+    {
+        for (int i = 1; i <= 10; i++) 
+        {
+            System.out.println("Book writing Processing");
+           
+        }
+    }
+
+    public void run() 
+    {
+        bookWriting();
+    }
+}
